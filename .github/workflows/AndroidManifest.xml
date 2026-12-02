@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Diperlukan agar aplikasi bisa MENDETEKSI emulator PS2 terpasang (package visibility, Android 11+). -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <!-- Tidak meminta izin storage: semua akses file lewat Storage Access Framework. -->
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HCTP">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".SettingsActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".GameLibraryActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".SaveDataActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".GraphicsActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".InfoActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity
+            android:name=".ControlsActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:screenOrientation="sensorLandscape" />
+    </application>
+</manifest>

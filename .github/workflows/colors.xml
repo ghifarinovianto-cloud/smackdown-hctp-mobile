@@ -1,0 +1,9 @@
+<resources>
+    <color name="hctp_black">#FF0B0B0D</color>
+    <color name="hctp_panel">#FF17171C</color>
+    <color name="hctp_red">#FFC8102E</color>
+    <color name="hctp_dark_red">#FF7A0A1C</color>
+    <color name="hctp_gold">#FFD4AF37</color>
+    <color name="hctp_grey">#FFB5B5BC</color>
+    <color name="ic_bg">#FF0B0B0D</color>
+</resources>

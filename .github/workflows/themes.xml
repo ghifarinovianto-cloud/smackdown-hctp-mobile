@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.HCTP" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/hctp_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">@color/hctp_gold</item>
+        <item name="android:textColorPrimary">#FFFFFFFF</item>
+    </style>
+
+    <style name="Widget.HCTP.MenuButton" parent="android:Widget.Material.Button">
+        <item name="android:background">@drawable/bg_menu_button</item>
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:minHeight">60dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+</resources>
